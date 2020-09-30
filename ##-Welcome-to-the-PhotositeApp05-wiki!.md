@@ -75,3 +75,24 @@ To connect to that instance I performed the following steps
 
 Command : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
+
+**- Deploying Rails application in Ubuntu**
+
+I created another EC2 instance and deployed rails application using the below steps. 
+**Instance Summary:**
+
+
+
+
+1. Connect to SSh using the following commands
+      ssh -i /Users/kavitha/Downloads/mykeypair.pem ubuntu@18.237.165.119
+2. Install ruby 
+      
+3. Install rails and all the required dependencies like yarn
+      
+4. Install yarn 
+      "curl -o- -L https://yarnpkg.com/install.sh | bash"
+
+**Copy the project folder from local machine to Ubuntu - Virtual machine by using the following command**
+  scp -i /Users/kavitha/Downloads/mykeypair.pem -r Photosite05 ubuntu@18.237.165.119:/home/ubuntu
+
