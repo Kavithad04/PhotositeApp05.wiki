@@ -21,4 +21,4 @@ Youtube link -
     1. Models: To create a model for User, Comments and photos - Tools/Run Rails generator/models and I gave the model name. There I have established the relationships for each model. For example: User can have many comments and many phots, Photos should belong to one user 
     2. Migration: When I created models, Migration file will be created under db/migration folder. In this file I created column for the tables user, phots and comments
     3. Data: Since, this is a simple and basic photo site application, All the user data, comments and photo information will pre populated and that can be Inserted in one file under db/migration folder. This file will have the respective informations for all the columns we created just like how we use insert query.
-2. Controller and views: This section will be used
+2. Controller and views: This section will be used123
