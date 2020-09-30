@@ -29,20 +29,21 @@ Launching AWS Ec2 instance:
 <img width="637" alt="Image (5)" src="https://user-images.githubusercontent.com/71798208/94745174-11170680-032f-11eb-9786-ff0b89ca6abf.png">
 
 2. Choose an Amazon Machine (AMI) and I selected Ubuntu Server 20
+<img width="817" alt="Image (6)" src="https://user-images.githubusercontent.com/71798208/94745505-add9a400-032f-11eb-997b-c2038e216be6.png">
 
 3. Choose an Instance type as t2.micro
-
+<img width="739" alt="Image (7)" src="https://user-images.githubusercontent.com/71798208/94745639-f2653f80-032f-11eb-8480-a3b40eedc15f.png">
 
 4. On the Review Launch page, Choose Launch
 <img width="792" alt="Image (12)" src="https://user-images.githubusercontent.com/71798208/94746445-91d70200-0331-11eb-933b-cf7fccf28296.png">
 
-
 5. Select an existing key pair or create a new key pair page, I downloaded a new pair and saved on my local machine. And, Clicked Launch Instance
 <img width="387" alt="Image (13)" src="https://user-images.githubusercontent.com/71798208/94746448-93a0c580-0331-11eb-9265-ecb4624c45df.png">
 
-The instance will be created successfully with status as running. To connect to that instance I performed the following steps
+The instance will be created successfully with status as running. 
 <img width="718" alt="Image (14)" src="https://user-images.githubusercontent.com/71798208/94746450-94d1f280-0331-11eb-84d6-f98afa3288d0.png">
 
 <img width="736" alt="Image (15)" src="https://user-images.githubusercontent.com/71798208/94746452-96031f80-0331-11eb-9a58-628ef7f6c759.png">
 
+To connect to that instance I performed the following steps
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
