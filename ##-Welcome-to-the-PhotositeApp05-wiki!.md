@@ -1,5 +1,3 @@
-## Welcome to the PhotositeApp05 wiki!
-
 **Project Description:** 
 In this section, I am going to show how to create a simple Photo-site app rails application using SQLite and deploy the project in AWS EC2 instance. Here, I approached two ways when deploying it on cloud. First, I created a Docker container in my local machine and deploy them in AWS EC2 instance and the other one is deploying the Rails application straight away in the EC2 instance. 
 
