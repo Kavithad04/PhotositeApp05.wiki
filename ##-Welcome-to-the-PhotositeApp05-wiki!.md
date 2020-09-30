@@ -35,9 +35,11 @@ _Youtube link - _
 
 <img width="594" alt="Image (20)" src="https://user-images.githubusercontent.com/71798208/94748195-9d2c2c80-0335-11eb-9a5c-d6282e690ac0.png">
 
-4. Now, Docker image and container created successfully
+4. Now, The RubyMine built the Docker image and running it in the container successfully
 
 <img width="1280" alt="Image (23)" src="https://user-images.githubusercontent.com/71798208/94748843-26902e80-0337-11eb-843f-343da87a7d48.png">
+
+<img width="795" alt="Image (25)" src="https://user-images.githubusercontent.com/71798208/94749963-e41c2100-0339-11eb-986f-5633922100fa.png">
 
 **Launching AWS Ec2 instance:**
 
@@ -70,5 +72,6 @@ The instance will be created successfully with status as running
 To connect to that instance I performed the following steps
 
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
+
 Command : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
