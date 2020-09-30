@@ -57,4 +57,13 @@ To connect to that instance I performed the following steps
 
 1. I Create a Docker File in RubyMine
 
+<img width="644" alt="Image (19)" src="https://user-images.githubusercontent.com/71798208/94748191-9b626900-0335-11eb-8390-a83aa6a7e50c.png">
+
+2. In Edit the configuration page, I gave the required changes to build the image. Image name, then I clicked build image option to run the image in a container after building, and bound the host and container ports
+
+2. Run the Docker file by clicking run at the top right 
+<img width="594" alt="Image (20)" src="https://user-images.githubusercontent.com/71798208/94748195-9d2c2c80-0335-11eb-9a5c-d6282e690ac0.png">
+
+Now, Docker image and container created successfully
+
 
