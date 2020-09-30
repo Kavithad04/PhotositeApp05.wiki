@@ -5,10 +5,10 @@ This is a mini project that explains how to create a simple Photo-site rails app
 
 **Table of contents:**
 1. Create simple Photo-site rails application on RubymineIDE
-2. Launching AWS EC2 instance
-3. Creating Docker image, DockerContainer and deploying in AWS EC2 instance
+2. Creating Docker image, DockerContainer and deploying in AWS EC2 instance
+3. Launching AWS EC2 instance
 4. Deploying Rails Application on EC2 Instance
-5. Issue 1 - what happens when an instance stops running?"
+5. Issue 1 - "what happens when an instance stops running?"
 6. Issue 2 - "what happens when you reboot an instance and what can you do?"
 
 **How to create a simple rails application:**
@@ -20,6 +20,24 @@ _Youtube link - _
     2. Migration: When I created models, the Migration file will be created under DB/migrate folder. In this file, I created a column for the tables user, photos, and comments
     3. Data: Since, this is a simple and basic photo site application, All the user data, comments, and photo information will pre-populated and that can be uploaded in one file under db/migrate folder. This file will have the respective information for all the columns we created just like how we use the insert query in a traditional database
     4. Controller and views: In this section, I have created two-controller User and comments which implement the URL  
+
+**Creating Docker image, DockerContainer and deploying in AWS EC2 instance**
+
+1. I Create a Docker File in RubyMine
+
+<img width="644" alt="Image (19)" src="https://user-images.githubusercontent.com/71798208/94748191-9b626900-0335-11eb-8390-a83aa6a7e50c.png">
+
+2. In Edit the configuration page, I gave the required changes to build the image. Image name, then I clicked build image option to run the image in a container after building and bound the host and container ports
+
+<img width="320" alt="Image (22)" src="https://user-images.githubusercontent.com/71798208/94748714-c8634b80-0336-11eb-8248-33d182035960.png">
+
+3. Run the Docker file by clicking run at the top right 
+
+<img width="594" alt="Image (20)" src="https://user-images.githubusercontent.com/71798208/94748195-9d2c2c80-0335-11eb-9a5c-d6282e690ac0.png">
+
+4. Now, Docker image and container created successfully
+
+<img width="1280" alt="Image (23)" src="https://user-images.githubusercontent.com/71798208/94748843-26902e80-0337-11eb-843f-343da87a7d48.png">
 
 **Launching AWS Ec2 instance:**
 
@@ -52,20 +70,5 @@ The instance will be created successfully with status as running
 To connect to that instance I performed the following steps
 
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
-
-**Creating Docker image, DockerContainer and deploying in AWS EC2 instance**
-
-1. I Create a Docker File in RubyMine
-
-<img width="644" alt="Image (19)" src="https://user-images.githubusercontent.com/71798208/94748191-9b626900-0335-11eb-8390-a83aa6a7e50c.png">
-
-2. In Edit the configuration page, I gave the required changes to build the image. Image name, then I clicked build image option to run the image in a container after building and bound the host and container ports
-
-<img width="320" alt="Image (22)" src="https://user-images.githubusercontent.com/71798208/94748714-c8634b80-0336-11eb-8248-33d182035960.png">
-
-2. Run the Docker file by clicking run at the top right 
-<img width="594" alt="Image (20)" src="https://user-images.githubusercontent.com/71798208/94748195-9d2c2c80-0335-11eb-9a5c-d6282e690ac0.png">
-
-Now, Docker image and container created successfully
-
+Command : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
