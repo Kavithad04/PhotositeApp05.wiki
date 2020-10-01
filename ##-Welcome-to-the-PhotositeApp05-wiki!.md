@@ -81,18 +81,36 @@ Command : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 I created another EC2 instance and deployed rails application using the below steps. 
 **Instance Summary:**
 
-
-
+<img width="766" alt="Image (27)" src="https://user-images.githubusercontent.com/71798208/94750666-6d802300-033b-11eb-8135-ddf12c29df00.png">
 
 1. Connect to SSh using the following commands
-      ssh -i /Users/kavitha/Downloads/mykeypair.pem ubuntu@18.237.165.119
+      "ssh -i /Users/kavitha/Downloads/mykeypair.pem ubuntu@18.237.165.119"
+
 2. Install ruby 
+      "sudo apt install ruby-railties"
+
+3. Install rubygems
+      "sudo apt=get install rubygems"
       
-3. Install rails and all the required dependencies like yarn
-      
-4. Install yarn 
+4. Install rails
+      "sudo gem install rails"
+  
+5. Install yarn 
       "curl -o- -L https://yarnpkg.com/install.sh | bash"
 
-**Copy the project folder from local machine to Ubuntu - Virtual machine by using the following command**
-  scp -i /Users/kavitha/Downloads/mykeypair.pem -r Photosite05 ubuntu@18.237.165.119:/home/ubuntu
+6. Install nodejs
+      " "
+
+7. Install SQLite
+      "sudo apt-get update -qq && apt-get install -y sqlite3 libsqlite3-dev"
+
+7. Install Bundle
+      "bundle install"
+
+8. I Copied the project folder Photosite005 from the local machine to Ubuntu - Virtual machine by using the following command**
+      "scp -i /Users/kavitha/Downloads/mykeypair.pem -r Photosite05 ubuntu@18.237.165.119:/home/ubuntu"
+
+Finally, I set the security group in your AWS console, so the port 3000 should be accepted, and run the rails application on Ubuntu
+
+
 
