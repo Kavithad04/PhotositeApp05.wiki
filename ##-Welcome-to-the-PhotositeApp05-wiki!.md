@@ -89,6 +89,8 @@ To connect to that instance I performed the following steps
 
 6. Finally run the docker container "sudo docker run -p 3000:3000 850236cd2c08"
 
+<img width="504" alt="Image (34)" src="https://user-images.githubusercontent.com/71798208/94786790-4a2e9580-0386-11eb-8f1f-e8ec25ffdd8d.png">
+
 
 
 http://34.221.45.97:3000/user/index
