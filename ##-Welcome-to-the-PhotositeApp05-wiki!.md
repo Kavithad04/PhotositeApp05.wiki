@@ -112,7 +112,7 @@ I created another EC2 instance and deployed rails application using the below st
 8. I Copied the project folder Photosite005 from the local machine to Ubuntu - Virtual machine by using the following command**
       "scp -i /Users/kavitha/Downloads/mykeypair.pem -r Photosite05 ubuntu@18.237.165.119:/home/ubuntu"
 
-Finally, I set the security group in your AWS console, so the port 3000 should be accepted, and run the rails application on Ubuntu
+Finally, I set the security group in your AWS console, so the port 3000 should be accepted, and run the rails application on Ubuntu using "rails s -b 0.0.0.0"
 
 
 
