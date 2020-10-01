@@ -73,7 +73,7 @@ To connect to that instance I performed the following steps
 
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
 
-**- Deploying Rails application in Ubuntu**
+**- Deploying Docker in AWS EC2 Ubuntu 20.04**
 
 1. Connect to instance : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
@@ -81,15 +81,17 @@ To connect to that instance I performed the following steps
 
 3. Push Docker image from Ruby mine to Docker hub 
 
-4. Pull Docker image to Ec2 instance using this command "docker pull kavitha0d4/photositeapp:photositeapp"
+<img width="770" alt="Image (31)" src="https://user-images.githubusercontent.com/71798208/94785238-2e29f480-0384-11eb-96b4-c5097e455a9f.png">
+
+4. Pull Docker image to Ec2 instance using this command "sudo docker pull kavitha0d4/photositeapp:photositeapp"
+
+5. Check your images has been pulled by "Docker image"
+
+6. Finally run the docker container "sudo docker run -p 3000:3000 850236cd2c08"
 
 
 
-
-
-
-
-http://54.185.105.118:3000/user/index
+http://34.221.45.97:3000/user/index
 
 
 **- Deploying Rails application in Ubuntu**
