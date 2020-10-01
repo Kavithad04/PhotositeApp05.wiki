@@ -43,8 +43,6 @@ _Youtube link - _
 
 **Launching AWS Ec2 instance:**
 
-_ Youtube link -_
-
 1. I clicked Launch Instance in Amazon Ec2 instance dashboard
 <img width="637" alt="Image (5)" src="https://user-images.githubusercontent.com/71798208/94745174-11170680-032f-11eb-9786-ff0b89ca6abf.png">
 
@@ -73,7 +71,7 @@ To connect to that instance I performed the following steps
 
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
 
-**- Deploying Docker in AWS EC2 Ubuntu 20.04**
+**- Deploying Docker in AWS EC2 Ubuntu 20.04** link: 
 
 1. Connect to instance: ssh -i "aws_mykey.pem" ubuntu@ec2-34-221-45-97.us-west-2.compute.amazonaws.com
 
@@ -95,7 +93,7 @@ http://34.221.45.97:3000/user/index
 
 <img width="634" alt="Image (35)" src="https://user-images.githubusercontent.com/71798208/94786802-4d298600-0386-11eb-8c8f-a1931307f33f.png">
 
-**- Deploying Rails application in Ubuntu**
+**- Deploying Rails application in Ubuntu** link: 
 
 I created another EC2 instance and deployed rails application using the below steps. 
 **Instance Summary:**
