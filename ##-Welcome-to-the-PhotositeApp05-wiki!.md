@@ -136,6 +136,8 @@ Finally, I set the security group in your AWS console, so the port 3000 should b
 **Issue 1 - "what happens when an instance stops running?"**
 When the instance stops, the Virtual machine connection will be lost permanently. Usually, Amazon will not charge after stopping the Instance but will be charging for storage volume because the data on the EBS volume will remain.
 
+
+
 **Issue 2 - "what happens when you reboot an instance and what can you do?"**
 When rebooting the instance, it holds its Private address but the Public IP address changes. Rebooting does not cost anything, billing starts when the user starts the instance and stops when terminating.
 
