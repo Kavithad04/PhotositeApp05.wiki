@@ -77,8 +77,11 @@ To connect to that instance I performed the following steps
 
 1. Connect to instance : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
-2. Install Docker
+2. Install Docker in ubuntu - I followed this page [How To Install and Use Docker on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
+3. Push Docker image from Ruby mine to Docker hub 
+
+4. Pull Docker image to Ec2 instance using this command "docker pull kavitha0d4/photositeapp:photositeapp"
 
 
 
@@ -128,7 +131,7 @@ Finally, I set the security group in your AWS console, so the port 3000 should b
 <img width="352" alt="Image (29)" src="https://user-images.githubusercontent.com/71798208/94756037-40d40780-034b-11eb-956b-105e71d3145e.png">
 
 **Issue 1 - "what happens when an instance stops running?"**
-
+When the user tries to stop the instance, 
 
 **Issue 2 - "what happens when you reboot an instance and what can you do?"**
 
