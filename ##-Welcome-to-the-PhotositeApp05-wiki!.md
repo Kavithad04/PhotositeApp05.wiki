@@ -13,7 +13,7 @@ This is a mini project that explains how to create a simple Photo-site rails app
 
 **How to create a simple rails application:**
 
-_Youtube link - _
+_Youtube link - _ [here](https://www.youtube.com/watch?v=m17wHscMi2Q)
 
 1. Database: The first step, I approached is to create a Database table for User, Comments, and Photos. In this application I used SQLite
     1. Models: To create a model for Users, Comments, and photos - Tools/Run Rails generator/models and I gave the model name. There I have established the relationships for each model. For example, User can have many comments and many phots, Photos should belong to one user and it can have many comments, and comments should belong to one user and one photo 
@@ -95,9 +95,11 @@ http://34.221.45.97:3000/user/index
 
 **- Deploying Rails application in Ubuntu** link: 
 
-I created another EC2 instance and deployed rails application using the below steps. 
-**Instance Summary:**
+I created another EC2 instance and deployed rails application using the below steps. link [here](https://www.youtube.com/watch?v=6t0x8HkwGL0)
 
+
+
+**Instance Summary:**
 <img width="766" alt="Image (27)" src="https://user-images.githubusercontent.com/71798208/94750666-6d802300-033b-11eb-8135-ddf12c29df00.png">
 
 1. Connect to SSh using the following commands
