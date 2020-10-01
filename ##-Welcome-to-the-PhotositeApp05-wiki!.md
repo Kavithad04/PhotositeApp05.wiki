@@ -1,7 +1,7 @@
-**Project Description:** 
+## Project Description:
 This is a mini project that explains how to create a simple Photo-site rails application using SQLite and deploy the project in AWS EC2 instance. Here, I approached two ways when deploying it on the cloud. First, I created a Docker container in my local machine and deploy them in AWS EC2 instance and the other one is deploying the Rails application straight away in the EC2 instance. 
 
-**Prerequisites:** Install Ruby, Rails, IDE(Rubymine IDE), Github, Docker, and AWS Console account
+## Prerequisites: Install Ruby, Rails, IDE(Rubymine IDE), Github, Docker, and AWS Console account
 
 **Table of contents:**
 1. Create simple Photo-site rails application on RubymineIDE
