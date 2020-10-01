@@ -86,7 +86,7 @@ To connect to that instance I performed the following steps
 
 
 
-
+http://54.185.105.118:3000/user/index
 
 
 **- Deploying Rails application in Ubuntu**
