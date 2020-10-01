@@ -75,7 +75,7 @@ To connect to that instance I performed the following steps
 
 **- Deploying Docker in AWS EC2 Ubuntu 20.04**
 
-1. Connect to instance : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
+1. Connect to instance: ssh -i "aws_mykey.pem" ubuntu@ec2-34-221-45-97.us-west-2.compute.amazonaws.com
 
 2. Install Docker in ubuntu - I followed this page [How To Install and Use Docker on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
