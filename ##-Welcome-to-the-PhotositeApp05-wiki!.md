@@ -78,6 +78,17 @@ To connect to that instance I performed the following steps
 1. Connect to instance : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
 2. Install Docker
+
+
+
+
+
+
+
+
+
+
+
 **- Deploying Rails application in Ubuntu**
 
 I created another EC2 instance and deployed rails application using the below steps. 
@@ -114,5 +125,11 @@ I created another EC2 instance and deployed rails application using the below st
 
 Finally, I set the security group in your AWS console, so the port 3000 should be accepted, and run the rails application on Ubuntu using "rails s -b 0.0.0.0"
 
+<img width="352" alt="Image (29)" src="https://user-images.githubusercontent.com/71798208/94756037-40d40780-034b-11eb-956b-105e71d3145e.png">
+
+**Issue 1 - "what happens when an instance stops running?"**
+
+
+**Issue 2 - "what happens when you reboot an instance and what can you do?"**
 
 
