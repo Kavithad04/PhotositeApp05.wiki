@@ -73,9 +73,11 @@ To connect to that instance I performed the following steps
 
 <img width="482" alt="Image (16)" src="https://user-images.githubusercontent.com/71798208/94746457-97cce300-0331-11eb-9cdb-972fd06cfa8e.png">
 
-Command : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
+**- Deploying Rails application in Ubuntu**
 
+1. Connect to instance : ssh -i /Users/kavitha/Downloads/aws_key.pem ubuntu@54.185.105.118
 
+2. Install Docker
 **- Deploying Rails application in Ubuntu**
 
 I created another EC2 instance and deployed rails application using the below steps. 
@@ -99,7 +101,7 @@ I created another EC2 instance and deployed rails application using the below st
       "curl -o- -L https://yarnpkg.com/install.sh | bash"
 
 6. Install nodejs
-      " "
+      "curl -fsSL https://deb.nodesource.com/gpgkey/nodesource.gpg.key | apt-key add -;"
 
 7. Install SQLite
       "sudo apt-get update -qq && apt-get install -y sqlite3 libsqlite3-dev"
