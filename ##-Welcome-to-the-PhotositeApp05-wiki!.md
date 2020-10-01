@@ -139,7 +139,9 @@ When the instance stops, the Virtual machine connection will be lost permanently
 
 
 **Issue 2 - "what happens when you reboot an instance and what can you do?"**
-When rebooting the instance, it holds its Private address but the Public IP address changes. Rebooting does not cost anything, billing starts when the user starts the instance and stops when terminating.
+When rebooting the instance, it holds its Private address but the Public IP address changes because it is not static. Rebooting does not cost anything, billing starts when the user starts the instance and stops when terminating.
+
+So, We need to assign IP in Elastic IP and then need to associate that newly assigned IP to the instance, So now if we reboot the server also IP will not change.
 
 
 
